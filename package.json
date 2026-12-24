@@ -10,7 +10,7 @@
     "sync": "node scripts/sync-archive.js"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.5",
+    "@11ty/eleventy": "^3.2.0",
     "fast-xml-parser": "^5.7.2"
   },
   "dependencies": {
